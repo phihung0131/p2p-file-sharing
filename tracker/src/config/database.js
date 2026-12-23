@@ -21,10 +21,10 @@ const dbState = [
 
 const connectionDatabase = async () => {
   try {
-    const db_uri = "mongodb+srv://btl-mmt.m4gxf.mongodb.net/?retryWrites=true&w=majority&appName=btl-mmt";
-    const db_name = "btl-mmt";
-    const db_user = "phihung0131";
-    const db_pass = "REDACTED";
+    const db_uri = process.env.DB_URI;
+    const db_name = process.env.DB_NAME;
+    const db_user = process.env.DB_USER;
+    const db_pass = process.env.DB_PASS;
 
     await mongoose.connect(db_uri, {
       dbName: db_name,

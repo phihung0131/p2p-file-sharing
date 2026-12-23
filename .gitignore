@@ -1,3 +1,12 @@
-node/__pycache__
-node/node_data
-node/node_config.json
+node_modules/
+build/
+dist/
+__pycache__/
+*.pyc
+.venv/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+node_data/
